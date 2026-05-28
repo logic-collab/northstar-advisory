@@ -1,0 +1,30 @@
+plugins = []
+functionsDirectory = "C:\\Users\\buzz\\Projects\\logic-forge-portfolio\\northstar-advisory\\netlify\\functions"
+functionsDirectoryOrigin = "config"
+headers = []
+redirects = []
+
+[functions]
+
+[functions."*"]
+
+[build]
+publish = "C:\\Users\\buzz\\Projects\\logic-forge-portfolio\\northstar-advisory\\dist"
+publishOrigin = "config"
+commandOrigin = "config"
+command = "npm run build"
+functions = "C:\\Users\\buzz\\Projects\\logic-forge-portfolio\\northstar-advisory\\netlify\\functions"
+
+[build.environment]
+
+[build.processing]
+
+[build.processing.css]
+
+[build.processing.html]
+
+[build.processing.images]
+
+[build.processing.js]
+
+[build.services]
